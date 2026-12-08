@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>RINOVAQ — Pesquisa</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main>
+  <!-- A página inicial original foi preservada. -->
+  <section class="hero" id="hero">
+    <div class="symbol" aria-hidden="true"><span class="orbit"></span><span class="core">R</span><span class="orbit-dot"></span></div>
+    <div class="wordmark">RINOVAQ<span class="wordmark-dot">.</span></div>
+    <p class="tagline">Search the world. Understand more.</p>
+    <form id="searchForm" class="searchbar">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="query" type="search" maxlength="500" placeholder="O que você deseja descobrir?" autocomplete="off" required>
+      <button type="submit" aria-label="Pesquisar">Pesquisar <span>↗</span></button>
+    </form>
+    <div class="quick-links">
+      <button data-query="Últimas notícias de tecnologia">Notícias</button>
+      <button data-query="Inteligência artificial: pesquisas e novidades">Inteligência artificial</button>
+      <button data-query="Artigos científicos sobre energia limpa">Pesquisa acadêmica</button>
+    </div>
+    <p class="privacy-note">Uma busca. Novas perspectivas.</p>
+  </section>
+
+  <section class="workspace hidden" id="workspace">
+    <div class="results-topline">
+      <a class="results-brand" href="/" aria-label="RINOVAQ início"><span class="results-logo">R</span><strong>RINOVAQ</strong></a>
+      <form id="resultsSearchForm" class="results-search"><input id="resultsQuery" type="search" maxlength="500" aria-label="Editar pesquisa"><button type="submit" aria-label="Pesquisar">⌕</button></form>
+      <div class="header-actions" aria-hidden="true"><span>⌁</span><span>▦</span><span>◉</span></div>
+    </div>
+    <nav class="search-tabs" id="searchTabs" aria-label="Tipos de resultado">
+      <button data-mode="ai">Modo IA</button><button class="active" data-mode="all">Tudo</button><button data-mode="videos">Vídeos</button><button data-mode="shorts">Vídeos curtos</button><button data-mode="images">Imagens</button><button data-mode="shopping">Shopping</button><button data-mode="news">Notícias</button><button data-mode="more">Mais⌄</button><button data-mode="tools">Ferramentas⌄</button>
+    </nav>
+    <div class="results-layout">
+      <section class="main-results">
+        <div class="query-heading"><span class="eyebrow">RESULTADOS DA PESQUISA</span><h1 id="queryTitle"></h1></div>
+        <div id="aiCompact" class="ai-compact hidden"><div class="akemi-avatar">A</div><div><div class="section-label">RESPOSTA RINOVAQ AI <span class="live-pill">AKEMI</span></div><div id="aiAnswer" class="answer"><div class="loading"><i></i><i></i><i></i> Akemi está analisando...</div></div></div></div>
+        <div class="results-head"><h2 id="resultsTitle">Resultados</h2><span id="resultCount" class="count"></span></div>
+        <div id="results" class="results-list"></div>
+      </section>
+      <aside class="knowledge-panel" id="knowledgePanel">
+        <div class="knowledge-head"><div class="knowledge-icon">R</div><div><h2 id="knowledgeTitle">RINOVAQ</h2><span id="knowledgeSubtitle">Painel de informações</span></div><button class="add-button" type="button">＋ Adicionar</button></div>
+        <div id="knowledgeVisual" class="knowledge-visual"><div class="knowledge-placeholder">R</div></div>
+        <p id="knowledgeText">Pesquise um assunto para visualizar informações e imagens relacionadas.</p>
+        <div class="knowledge-links" id="knowledgeLinks"></div>
+      </aside>
+    </div>
+    <button id="backTop" class="back-top">← Nova pesquisa</button>
+  </section>
+</main>
+<footer><span>© 2026 RINOVAQ</span><span>THE FUTURE OF SEARCH</span><span>Feito para explorar o conhecimento.</span></footer>
+<div id="toast" role="status" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
