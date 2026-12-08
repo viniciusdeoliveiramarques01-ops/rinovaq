@@ -1,0 +1,14 @@
+
+{
+  "name": "rinovaq",
+  "version": "1.0.0",
+  "description": "Buscador inteligente RINOVAQ com assistente virtual Akemi IA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
