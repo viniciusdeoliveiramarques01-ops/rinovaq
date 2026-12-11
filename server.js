@@ -15,7 +15,7 @@ if (fs.existsSync(ENV_FILE)) {
 const PORT=process.env.PORT||3000;
 const TAVILY_API_KEY=process.env.TAVILY_API_KEY;
 const GEMINI_API_KEY=process.env.GEMINI_API_KEY;
-const GEMINI_MODEL=process.env.GEMINI_MODEL||'gemini-2.5-flash';
+const GEMINI_MODEL=process.env.GEMINI_MODEL||'gemini-3.5-flash-lite';
 const ROOT=path.join(__dirname,'public');
 function send(res,status,body,type='application/json; charset=utf-8'){
   res.writeHead(status,{'Content-Type':type,'Access-Control-Allow-Origin':'*'});
